@@ -7,6 +7,7 @@ Ocorre quando os planos atômicos apresentam uma distorção em forma de espiral
 **Discordância helicoidal** é um defeito linear que ==🟡surge quando uma tensão de cisalhamento provoca o deslocamento de uma parte do cristal em relação à outra por uma distância equivalente ao espaçamento atômico.== Essa deformação fica concentrada ao longo de uma linha específica da estrutura cristalina, chamada linha da discordância. Seu nome vem da disposição dos planos atômicos, que assumem uma configuração semelhante a uma espiral ao redor dessa linha.
 
 - Produz distorção na rede
+
 - O [[Faculdade/EPM/IMPERFEIÇÕES CRISTALINAS/Imperfeições Cristalinas#Vetor de Burgers\|vetor de Burger]] é paralelo à direção da linha de discordância
 
 - Produz uma estrutura semelhante a uma rampa helicoidal.

@@ -6,7 +6,7 @@
 
 **Walter Schottky** e **Yakov Frenkel** foram dois físicos teóricos fundamentais para a física do estado sólido e a ciência dos materiais, conhecidos por descrever defeitos pontuais em redes cristalinas que levam seus nomes
 
-### Defeitos de Frenkel
+### **Defeitos de Frenkel**
 Os defeitos de Frenkel ocorrem quando um átomo ou íon (geralmente um cátion) deixa sua posição normal na rede cristalina, indo para uma posição intersticial na mesma.
 Isso produz dois defeitos simultaneamente:
 
@@ -14,14 +14,14 @@ Isso produz dois defeitos simultaneamente:
     
 2. Um íon intersticial em outra posição da estrutura.
 
-### **Como acontece?**
+#### Como acontece?
 Imagine um cristal iônico no qual um cátion ocupa sua posição normal.
 
 Por algum motivo, esse íon deixa sua posição e se desloca para um espaço intersticial.
 
 A posição original fica vazia, enquanto o íon passa a ocupar uma posição que normalmente não estaria preenchida.
 
-### **9.2. Consequências**
+#### Consequências
 
 - Alteração da organização local dos íons.
     
@@ -35,7 +35,7 @@ A posição original fica vazia, enquanto o íon passa a ocupar uma posição qu
 
 Diferentemente do defeito de Schottky, o defeito de Frenkel, por si só, não provoca a diminuição do número total de íons do cristal nem necessariamente sua densidade.
 
-### Exemplos
+#### Exemplos
 
 - Cloreto de prata (AgCl).
     
@@ -43,9 +43,9 @@ Diferentemente do defeito de Schottky, o defeito de Frenkel, por si só, não pr
     
 - Alguns outros cristais iônicos.
 
-### Defeitos de Schottky
+### **Defeitos de Schottky**
 Os defeitos de Schottky acontecem quando um átomo ou íon deixa sua posição normal na rede cristalina, formando portanto também um vazio, indo no entanto para um posição na superfície do cristal.
-### **Como acontece?**
+#### Como acontece?
 
 Imagine um cristal de cloreto de sódio (NaCl).
 
@@ -60,7 +60,7 @@ O defeito de Schottky acontece quando são criadas lacunas em posições de cát
 
 Assim, o cristal continua eletricamente neutro.
 
-### **8.2. Consequências**
+#### Consequências
 
 - Diminuição da densidade do cristal.
     
@@ -70,7 +70,7 @@ Assim, o cristal continua eletricamente neutro.
     
 - Possível influência na condutividade iônica.
 
-### **Exemplos**
+#### Exemplos
 
 - Cloreto de sódio (NaCl).
     
